@@ -107,6 +107,12 @@ friendship lie-detector quiz. Original docs (`friendship-meter-spec*.md`) are hi
    **Done 2026-10-18 (Claude, built-in browser):** Ads = Yes, Advertising ID = Yes (analytics/ads/fraud),
    Data safety AdMob rows (collected + shared, required), description "no ads" line replaced, release
    3 (1.0.1) at 100% rollout saved. Publishing overview: 4 changes waiting — owner presses "Send for review".
+6. **Graphics upgrade, 1.0.2 (4) built 2026-11-26:** 3D glossy homidev art approved by Homi: mascot 1444, ice 1452,
+   popcorn 1449, flames 1454, sleepy mascot 1456 (empty My verdicts), feature backdrop 1458 (rejected: skeptic 1448).
+   Still open: skeptic re-run 1856 (21-40%), crown 1455 (81-100%) and unused mascot B 1445 await Homi; those bands keep
+   the Oct stickers. New launcher/Play icon + feature graphic (`assets/icon/build_store_graphics.sh`); store screenshots
+   rendered by `flutter test tool/store_screens_test.dart` -> `store-assets/screenshots/`. Signed AAB in
+   `releases/friendshipmania-1.0.2+4.aab` (gitignored, 69 MB: the `_raw.png` copies are bundled). Owner uploads to Production.
 4. **Shared phone incident (2026-10-10):** the A12 was also being used by the takhti_grow session; one batch
    of my adb taps/typing landed in TakhtiGrow (navigation only, nothing destructive). Always check the
    foreground package before sending adb input.
