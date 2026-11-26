@@ -7,7 +7,7 @@ import 'package:friendshipmania/services/scoring.dart';
 import 'package:friendshipmania/widgets/cropped_art.dart';
 
 void main() {
-  final shownArt = [mascotAsset, for (final b in soloScoreBands) b.sticker];
+  final shownArt = [mascotAsset, sleepyMascotAsset, for (final b in soloScoreBands) b.sticker];
 
   test('every verdict band has its own sticker', () {
     expect(soloScoreBands.map((b) => b.sticker).toSet().length, soloScoreBands.length);

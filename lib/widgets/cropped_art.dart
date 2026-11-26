@@ -17,18 +17,21 @@ class ArtCrop {
 /// art isn't always centred), so showing the whole canvas made them tiny.
 /// When swapping in new art, re-measure and add it here.
 const Map<String, ArtCrop> artCrops = {
-  // Mascot (detective bean)
-  'assets/images/20261010-1125-friendshipmania-icon-01_cutout.png':
-      ArtCrop(0.240, 0.206, 0.520, 0.628),
+  // Mascot (detective bean, 3D glossy, Nov 2026)
+  'assets/images/20261126-1444-friendshipmania-icon-01_cutout.png':
+      ArtCrop(0.166, 0.145, 0.669, 0.775),
+  // Sleepy mascot (empty "My verdicts")
+  'assets/images/20261126-1456-friendshipmania-icon-01_cutout.png':
+      ArtCrop(0.146, 0.231, 0.686, 0.712),
   // Verdict stickers
-  'assets/images/20261010-1125-friendshipmania-icon-02_cutout.png':
-      ArtCrop(0.241, 0.227, 0.525, 0.561),
+  'assets/images/20261126-1452-friendshipmania-icon-01_cutout.png':
+      ArtCrop(0.197, 0.189, 0.586, 0.729),
   'assets/images/20261010-1125-friendshipmania-icon-03_cutout.png':
       ArtCrop(0.233, 0.243, 0.531, 0.506),
-  'assets/images/20261010-1126-friendshipmania-icon-01_cutout.png':
-      ArtCrop(0.300, 0.268, 0.395, 0.534),
-  'assets/images/20261010-1127-friendshipmania-icon-01_cutout.png':
-      ArtCrop(0.067, 0.288, 0.892, 0.477),
+  'assets/images/20261126-1449-friendshipmania-icon-01_cutout.png':
+      ArtCrop(0.206, 0.112, 0.591, 0.801),
+  'assets/images/20261126-1454-friendshipmania-icon-01_cutout.png':
+      ArtCrop(0.108, 0.200, 0.802, 0.634),
   'assets/images/20261010-1127-friendshipmania-icon-02_cutout.png':
       ArtCrop(0.175, 0.116, 0.652, 0.330),
 };

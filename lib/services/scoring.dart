@@ -47,7 +47,7 @@ const List<ScoreBand> soloScoreBands = [
     minPercent: 0,
     maxPercent: 20,
     emoji: '❄️',
-    sticker: 'assets/images/20261010-1125-friendshipmania-icon-02_cutout.png',
+    sticker: 'assets/images/20261126-1452-friendshipmania-icon-01_cutout.png',
     title: 'Frenemies With Wi-Fi',
     subtitle:
         "Your answers read like a hostage note. Someone's contacts list needs a glow-up.",
@@ -65,7 +65,7 @@ const List<ScoreBand> soloScoreBands = [
     minPercent: 41,
     maxPercent: 60,
     emoji: '🍿',
-    sticker: 'assets/images/20261010-1126-friendshipmania-icon-01_cutout.png',
+    sticker: 'assets/images/20261126-1449-friendshipmania-icon-01_cutout.png',
     title: 'Side-Quest Besties',
     subtitle:
         "Fun, mostly drama-free, invited to the hangout but not the group trip.",
@@ -74,7 +74,7 @@ const List<ScoreBand> soloScoreBands = [
     minPercent: 61,
     maxPercent: 80,
     emoji: '🔥',
-    sticker: 'assets/images/20261010-1127-friendshipmania-icon-01_cutout.png',
+    sticker: 'assets/images/20261126-1454-friendshipmania-icon-01_cutout.png',
     title: 'Actual Real Friends, No Cap',
     subtitle: "Genuine, load-bearing friendship. Your aura just levelled up.",
   ),

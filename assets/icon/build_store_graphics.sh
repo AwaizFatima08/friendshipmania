@@ -6,10 +6,16 @@ set -e
 cd "$(dirname "$0")"
 IMG=../images
 B=.build; mkdir -p $B
-convert $IMG/20261010-1125-friendshipmania-icon-01_cutout.png -trim +repage $B/mascot.png
-for n in 1125-friendshipmania-icon-02 1126-friendshipmania-icon-01 1127-friendshipmania-icon-01 1127-friendshipmania-icon-02; do
-  convert $IMG/20261010-${n}_cutout.png -trim +repage $B/st_$n.png
+convert $IMG/20261126-1444-friendshipmania-icon-01_cutout.png -trim +repage $B/mascot.png
+# Verdict stickers: ice, popcorn, flames.
+for n in 1452 1449 1454; do
+  convert $IMG/20261126-${n}-friendshipmania-icon-01_cutout.png -trim +repage $B/st_$n.png
 done
+# Feature-graphic backdrop: the middle 1024x500 band of the square image.
+convert $IMG/20261126-1458-friendshipmania-image-01_raw.png -crop 1024x500+0+262 +repage \
+  \( +clone -crop 180x270+430+0 +repage \) -geometry +844+0 -composite \
+  \( +clone -crop 220x40+430+0 +repage \) -geometry +0+0 -composite $B/backdrop.png
+# (the two pastes copy clean gradient over the props that sat behind the title)
 inkscape icon_background.svg --export-type=png --export-filename=icon_background.png -w 1024 -h 1024 >/dev/null 2>&1
 # Adaptive foreground: mascot inside the ~61% safe circle.
 convert -size 1024x1024 xc:none \( $B/mascot.png -resize 420x511 \) -gravity center -composite icon_foreground.png

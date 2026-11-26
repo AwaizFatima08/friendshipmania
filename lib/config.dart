@@ -26,4 +26,8 @@ const List<String> attributionLines = [
 
 /// The detective-bean mascot (approved homidev asset, see ASSET-REGISTER.md).
 const String mascotAsset =
-    'assets/images/20261010-1125-friendshipmania-icon-01_cutout.png';
+    'assets/images/20261126-1444-friendshipmania-icon-01_cutout.png';
+
+/// The same mascot asleep, for the empty "My verdicts" screen.
+const String sleepyMascotAsset =
+    'assets/images/20261126-1456-friendshipmania-icon-01_cutout.png';

@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
+import '../config.dart';
 import '../services/ads_service.dart';
 import '../services/app_services.dart';
 import '../services/user_data_service.dart';
+import '../widgets/cropped_art.dart';
 import '../widgets/gradient_page.dart';
 import '../widgets/mute_button.dart';
 
@@ -48,6 +50,7 @@ class HistoryScreen extends StatelessWidget {
           if (reports.isEmpty) {
             return const _Message(
               emoji: '🕵️',
+              art: sleepyMascotAsset,
               text: 'No verdicts yet. Your friendships are suspiciously un-judged.',
             );
           }
@@ -124,9 +127,12 @@ class HistoryScreen extends StatelessWidget {
 }
 
 class _Message extends StatelessWidget {
-  const _Message({required this.emoji, required this.text});
+  const _Message({required this.emoji, this.art, required this.text});
 
   final String emoji;
+
+  /// Approved artwork shown instead of [emoji] (which stays as the fallback).
+  final String? art;
   final String text;
 
   @override
@@ -137,7 +143,14 @@ class _Message extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(emoji, style: const TextStyle(fontSize: 64)),
+            if (art == null)
+              Text(emoji, style: const TextStyle(fontSize: 64))
+            else
+              CroppedArt(
+                asset: art!,
+                height: 160,
+                fallback: Text(emoji, style: const TextStyle(fontSize: 64)),
+              ),
             const SizedBox(height: 16),
             Text(
               text,
