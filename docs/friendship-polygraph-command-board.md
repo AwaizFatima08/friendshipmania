@@ -112,7 +112,8 @@ friendship lie-detector quiz. Original docs (`friendship-meter-spec*.md`) are hi
    Still open: skeptic re-run 1856 (21-40%), crown 1455 (81-100%) and unused mascot B 1445 await Homi; those bands keep
    the Oct stickers. New launcher/Play icon + feature graphic (`assets/icon/build_store_graphics.sh`); store screenshots
    rendered by `flutter test tool/store_screens_test.dart` -> `store-assets/screenshots/`. Signed AAB in
-   `releases/friendshipmania-1.0.2+4.aab` (gitignored, 69 MB: the `_raw.png` copies are bundled). Owner uploads to Production.
+   `releases/friendshipmania-1.0.2+4.aab` (gitignored, 69 MB: the `_raw.png` copies are bundled). **Submitted for review by the owner 2026-11-27** (AAB, icon, feature graphic, 5 new screenshots).
+   Next bump: 1.0.3+5 (any sticker swap now needs a new build).
 4. **Shared phone incident (2026-10-10):** the A12 was also being used by the takhti_grow session; one batch
    of my adb taps/typing landed in TakhtiGrow (navigation only, nothing destructive). Always check the
    foreground package before sending adb input.
