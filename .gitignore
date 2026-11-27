@@ -36,3 +36,8 @@ marketing/launch/qrgen/pubspec.lock
 # Release bundles and raw store renders (kept locally, not in git)
 releases/
 store-assets/raw/
+
+# Backup script log and local secrets
+scripts/backup.log
+.secrets/
+.env*
